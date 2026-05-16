@@ -1,0 +1,24 @@
+{
+  "name": "how-to-scrape-tiktok-shop-in-nodejs",
+  "version": "1.0.0",
+  "description": "Example Node.js project showing how to scrape TikTok Shop products using the Apify TikTok Shop Product Scraper actor.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "tiktok-shop",
+    "tiktok",
+    "ecommerce",
+    "web-scraping",
+    "apify",
+    "apify-actor",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.9.3",
+    "dotenv": "^16.4.5"
+  }
+}

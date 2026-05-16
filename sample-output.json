@@ -1,0 +1,162 @@
+[
+  {
+    "productId": "1729587769570529799",
+    "sellerId": "7495794203056835079",
+    "url": "https://www.tiktok.com/shop/pdp/x/1729587769570529799",
+    "countryCode": "us",
+    "title": "3 Bottles of Goli Ashwagandha & Vitamin D Gummy - Mixed Berry, KSM-66, Vegan, Plant Based, Non-GMO, Gluten & Gelatin Free",
+    "brand": "Goli Nutrition",
+    "categoryPath": [
+      "Health",
+      "Nutrition & Wellness",
+      "Vitamins, Minerals & Wellness Supplements",
+      "Vitamins Supplements"
+    ],
+    "price": 14.98,
+    "originalPrice": 24.99,
+    "discountPercent": 40,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "soldCount": 853744,
+    "availableQuantity": 247869,
+    "ratingScore": 4.7,
+    "ratingCount": 71077,
+    "ratingDistribution": { "1": 3225, "2": 762, "3": 1815, "4": 4656, "5": 60619 },
+    "images": [
+      "https://p16-oec-general-useast5.ttcdn-us.com/.../image-1.jpeg",
+      "https://p16-oec-general-useast5.ttcdn-us.com/.../image-2.jpeg"
+    ],
+    "variants": [
+      {
+        "skuId": "1729587788239049223",
+        "skuName": "ASW03",
+        "propertyPairs": [{ "name": "Pack", "value": "3 Bottles" }],
+        "availableQuantity": 247869,
+        "isPreOrder": false
+      }
+    ],
+    "shop": {
+      "sellerId": "7495794203056835079",
+      "shopName": "Goli Nutrition",
+      "shopLink": "https://www.tiktok.com/shop/store/goli-nutrition/7495794203056835079",
+      "shopRating": 4.6,
+      "soldCount": 5310325,
+      "onSellProductCount": 57,
+      "reviewCount": 382362,
+      "followersCount": 541437,
+      "videoCount": 2479,
+      "region": "US"
+    },
+    "source": "input",
+    "scrapedAt": "2026-05-16T09:34:00.000Z"
+  },
+  {
+    "productId": "1729603218904516742",
+    "sellerId": "7495794203056835079",
+    "url": "https://www.tiktok.com/shop/pdp/x/1729603218904516742",
+    "countryCode": "us",
+    "title": "Goli Apple Cider Vinegar Gummies - 60 Count, Vegan, Vitamin B12, Gelatin-Free, Gluten-Free, Non-GMO",
+    "brand": "Goli Nutrition",
+    "categoryPath": [
+      "Health",
+      "Nutrition & Wellness",
+      "Vitamins, Minerals & Wellness Supplements",
+      "Vitamins Supplements"
+    ],
+    "price": 18.99,
+    "originalPrice": 24.99,
+    "discountPercent": 24,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "soldCount": 412305,
+    "availableQuantity": 158902,
+    "ratingScore": 4.8,
+    "ratingCount": 38421,
+    "ratingDistribution": { "1": 982, "2": 511, "3": 1240, "4": 3618, "5": 32070 },
+    "images": [
+      "https://p16-oec-general-useast5.ttcdn-us.com/.../acv-1.jpeg",
+      "https://p16-oec-general-useast5.ttcdn-us.com/.../acv-2.jpeg"
+    ],
+    "variants": [
+      {
+        "skuId": "1729603220012345678",
+        "skuName": "ACV60",
+        "propertyPairs": [{ "name": "Pack", "value": "1 Bottle" }],
+        "availableQuantity": 158902,
+        "isPreOrder": false
+      }
+    ],
+    "shop": {
+      "sellerId": "7495794203056835079",
+      "shopName": "Goli Nutrition",
+      "shopLink": "https://www.tiktok.com/shop/store/goli-nutrition/7495794203056835079",
+      "shopRating": 4.6,
+      "soldCount": 5310325,
+      "onSellProductCount": 57,
+      "reviewCount": 382362,
+      "followersCount": 541437,
+      "videoCount": 2479,
+      "region": "US"
+    },
+    "source": "input",
+    "scrapedAt": "2026-05-16T09:34:01.000Z"
+  },
+  {
+    "productId": "1729712348901234567",
+    "sellerId": "7488123456789012345",
+    "url": "https://www.tiktok.com/shop/pdp/x/1729712348901234567",
+    "countryCode": "us",
+    "title": "Wireless Bluetooth Earbuds - Noise Cancelling, 40H Playtime, IPX7 Waterproof",
+    "brand": "SoundPro",
+    "categoryPath": [
+      "Electronics",
+      "Audio",
+      "Headphones & Earphones",
+      "Wireless Earbuds"
+    ],
+    "price": 29.99,
+    "originalPrice": 79.99,
+    "discountPercent": 62,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "soldCount": 215688,
+    "availableQuantity": 84210,
+    "ratingScore": 4.6,
+    "ratingCount": 19874,
+    "ratingDistribution": { "1": 612, "2": 397, "3": 821, "4": 2210, "5": 15834 },
+    "images": [
+      "https://p16-oec-general-useast5.ttcdn-us.com/.../earbuds-1.jpeg",
+      "https://p16-oec-general-useast5.ttcdn-us.com/.../earbuds-2.jpeg"
+    ],
+    "variants": [
+      {
+        "skuId": "1729712349001122334",
+        "skuName": "SP-BLK",
+        "propertyPairs": [{ "name": "Color", "value": "Black" }],
+        "availableQuantity": 42105,
+        "isPreOrder": false
+      },
+      {
+        "skuId": "1729712349001122335",
+        "skuName": "SP-WHT",
+        "propertyPairs": [{ "name": "Color", "value": "White" }],
+        "availableQuantity": 42105,
+        "isPreOrder": false
+      }
+    ],
+    "shop": {
+      "sellerId": "7488123456789012345",
+      "shopName": "SoundPro Official",
+      "shopLink": "https://www.tiktok.com/shop/store/soundpro-official/7488123456789012345",
+      "shopRating": 4.5,
+      "soldCount": 1284502,
+      "onSellProductCount": 32,
+      "reviewCount": 98421,
+      "followersCount": 215688,
+      "videoCount": 412,
+      "region": "US"
+    },
+    "source": "input",
+    "scrapedAt": "2026-05-16T09:34:02.000Z"
+  }
+]
